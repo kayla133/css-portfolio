@@ -1,0 +1,109 @@
+.status-badge {
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.35);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+
+    nav a {
+        transition: color 0.3s ease, background-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus-visible {
+        color: #007bff;
+        background-color: #f8f9fa;
+    }
+
+    .nav-cta {
+        transition:
+            color 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+            background-color 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+            box-shadow 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .nav-cta:hover,
+    .nav-cta:focus-visible {
+        color: #fff;
+        background-color: #007bff;
+        box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    }
+
+
+    .btn-primary {
+        transition:
+            color 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+            background-color 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+            transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+            box-shadow 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+        color: #fff;
+        background-color: #0056b3;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-secondary {
+        transition:
+            background-color 0.2s ease-out,
+            border-color 0.2s ease-out;
+    }
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+        background-color: #e7f1ff;
+        border-color: #007bff;
+    }
+
+    .btn-ghost {
+        transition: background-color 0.2s ease-out;
+    }
+    .btn-ghost:hover,
+    .btn-ghost:focus-visible {
+        background-color: rgba(0, 123, 255, 0.08);
+    }
+
+
+    .card {
+        transition:
+            transform 0.3s ease-out,
+            box-shadow 0.3s ease-out;
+    }
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        transition:
+            transform 0.2s ease-out,
+            box-shadow 0.2s ease-out;
+    }
+
+    .card-link {
+        transition:
+            color 0.2s ease-out,
+            text-decoration-color 0.2s ease-out;
+    }
+    .card-link:hover,
+    .card-link:focus-visible {
+        color: #0056b3;
+        text-decoration-color: currentColor;
+    }
+
+    @keyframes status-pulse {
+        from {
+            transform: scale(1);
+            opacity: 1;
+        }
+        to {
+            transform: scale(1.05);
+            opacity: 0.7;
+        }
+    }
+
+    .status-badge {
+        animation-name: status-pulse;
+        animation-duration: 1.5s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+    }
+
+}
