@@ -23,6 +23,7 @@ every push to main.
 - [Subgrid Card Grid](unit-4/grid-layouts/cards.html)
 - [Container Query Component](unit-4/advanced/container-demo.html)
 - [Sticky Section Headers](unit-4/advanced/sticky-demo.html)
+- [Motion and Activity Dashboard](unit-6/motion/index.html)
 - [Resume](resume.html)
 - [Contact](contact.html)
 
