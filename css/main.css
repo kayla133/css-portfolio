@@ -12,6 +12,7 @@
 @import url('components/card.css') layer(components);
 @import url('components/effects.css') layer(components);
 @import url('components/theme-toggle.css') layer(components);
+@import url('components/icons.css') layer(components);
 
 @media print {
     @page {

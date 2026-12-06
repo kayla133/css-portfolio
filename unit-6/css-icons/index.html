@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pure CSS Icons</title>
+  <link rel="stylesheet" href="css-icons.css">
+</head>
+<body>
+  <h1>Pure CSS Icons</h1>
+
+  <main class="icon-row">
+    <div class="icon-card">
+      <span class="arrow-down"></span>
+      <p class="label">Border triangle</p>
+    </div>
+
+    <div class="icon-card">
+      <span class="chevron-right"></span>
+      <p class="label">Rotated border chevron</p>
+    </div>
+
+    <div class="icon-card">
+      <button type="button" class="menu-button" aria-label="Menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <p class="label">Hamburger to close</p>
+    </div>
+
+    <!-- >>> STEP 13 | PART 9: SVG EXAMPLE -->
+    <!-- >>> ACTION: delete the opening and closing comment lines around the card below -->
+    
+    <div class="icon-card">
+      <svg viewBox="0 0 24 24" width="48" height="48" aria-hidden="true">
+        <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+      </svg>
+      <p class="label">SVG location pin</p>
+    </div>
+  </main>
+
+  <!-- >>> STEP 7 | PART 5: TOGGLE SCRIPT -->
+  <!-- >>> ACTION: delete the opening and closing comment lines around the script below -->
+  
+  <script>
+    const btn = document.querySelector('.menu-button');
+    const icon = btn.querySelector('.hamburger');
+
+    btn.addEventListener('click', () => {
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      icon.classList.toggle('is-open', !isOpen);
+    });
+  </script>
+</body>
+</html>
