@@ -30,6 +30,12 @@ every push to main.
 The printable resume is available at [Resume](resume.html), and the site
 includes a styled contact form at [Contact](contact.html).
 
+## Accessible SVG Icons
+
+The home page uses a hidden Lucide SVG sprite for navigation, project links,
+and the theme control. Decorative icons are hidden from assistive technology,
+while the icon-only theme control has an accessible label.
+
 ## Typography
 
 The typography system uses a modular scale from `--font-size-xs` through

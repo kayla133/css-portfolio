@@ -15,31 +15,80 @@
 </head>
 
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true">
+        <symbol id="icon-house" viewBox="0 0 24 24">
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+        </symbol>
+        <symbol id="icon-circle-user-round" viewBox="0 0 24 24">
+            <path d="M17.925 20.056a6 6 0 0 0-11.851.001" />
+            <circle cx="12" cy="11" r="4" />
+            <circle cx="12" cy="12" r="10" />
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+        </symbol>
+        <symbol id="icon-monitor" viewBox="0 0 24 24">
+            <rect width="20" height="14" x="2" y="3" rx="2" />
+            <line x1="8" x2="16" y1="21" y2="21" />
+            <line x1="12" x2="12" y1="17" y2="21" />
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+            <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+        </symbol>
+    </svg>
     <nav class="portfolio-nav" aria-label="Portfolio navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html" aria-current="page">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-house"></use></svg>
+            <span>Home</span>
+        </a>
+        <a href="resume.html">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-circle-user-round"></use></svg>
+            <span>Resume</span>
+        </a>
+        <a href="contact.html">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg>
+            <span>Contact</span>
+        </a>
     </nav>
     <header>
         <h1>Makayla Hansen | WDD 331R Advanced CSS</h1>
         <details class="theme-menu">
-            <summary class="theme-control">
-                <span class="visually-hidden">Color scheme</span>
+            <summary class="theme-control" aria-label="Color scheme">
+                <svg class="icon theme-icon theme-icon-light" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>
+                <svg class="icon theme-icon theme-icon-system" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-monitor"></use></svg>
+                <svg class="icon theme-icon theme-icon-dark" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>
             </summary>
             <div class="theme-extra" role="group" aria-label="Choose color scheme">
                 <label class="theme-control theme-pick" data-theme-pick="light">
                     <input name="theme-preference" type="radio" value="light">
-                    <span aria-hidden="true">&#9788;&#65039;</span>
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>
                     <span class="visually-hidden">Light</span>
                 </label>
                 <label class="theme-control theme-pick" data-theme-pick="system">
                     <input name="theme-preference" type="radio" value="system">
-                    <span aria-hidden="true">&#9881;&#65039;</span>
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-monitor"></use></svg>
                     <span class="visually-hidden">System default</span>
                 </label>
                 <label class="theme-control theme-pick" data-theme-pick="dark">
                     <input name="theme-preference" type="radio" value="dark">
-                    <span aria-hidden="true">&#127766;</span>
+                    <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>
                     <span class="visually-hidden">Dark</span>
                 </label>
             </div>
@@ -55,55 +104,55 @@
             <h3 class="card__title">Custom Properties and Nesting</h3>
             <p class="card__text">Explore the power of CSS custom properties and nesting to create more maintainable and
                 scalable styles.</p>
-            <a class="card__link" href="unit-1/custom-properties/index.html">View Project</a>
+            <a class="card__link" href="unit-1/custom-properties/index.html">View Project<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
 
         <article class="card">
             <h3 class="card__title">Layered Components</h3>
             <p class="card__text">Learn how to build complex UI components using a layered approach with CSS.</p>
-            <a class="card__link" href="unit-2/index.html">View Project</a>
+            <a class="card__link" href="unit-2/index.html">View Project<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
 
         <article class="card">
             <h3 class="card__title">Visual Effects Showcase</h3>
             <p class="card__text">Explore layered shadows, gradients, filters, frosted glass, and animated effects.</p>
-            <a class="card__link" href="unit-3/visual-effects/index.html">View Project</a>
+            <a class="card__link" href="unit-3/visual-effects/index.html">View Project<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
 
         <article class="card">
             <h3 class="card__title">Marker, Backdrop, and Selector</h3>
             <p class="card__text">Learn how to use CSS markers, backdrops, and selectors to create more dynamic and
                 interactive designs.</p>
-            <a class="card__link" href="https://youtu.be/w5axSxCN5OI">View Video</a>
+            <a class="card__link" href="https://youtu.be/w5axSxCN5OI">View Video<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
 
         <article class="card">
             <h3 class="card__title">CSS Relative Color Syntax Demo</h3>
             <p class="card__text">Learn how to implement CSS relative color syntax for more flexible and maintainable
                 color schemes.</p>
-            <a class="card__link" href="https://youtu.be/pPNWBswIgk0">View Video</a>
+            <a class="card__link" href="https://youtu.be/pPNWBswIgk0">View Video<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
         <article class="card">
             <h3 class="card__title">CSS Setup and Plugins</h3>
             <p class="card__text">Learn how to set up and use CSS plugins to extend the functionality of your styles.
             </p>
-            <a class="card__link" href="color/index.html">View Project</a>
+            <a class="card__link" href="color/index.html">View Project<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
         <article class="card">
             <h3 class="card__title">Editorial Grid</h3>
             <p class="card__text">Learn how to create editorial grids layouts using modern CSS techniques.</p>
-            <a class="card__link" href="unit-4/grid-layouts/editorial.html">View Editorial Page</a>
+            <a class="card__link" href="unit-4/grid-layouts/editorial.html">View Editorial Page<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
         <article class="card">
             <h3 class="card__title">Responsive Card Grid</h3>
             <p class="card__text">Learn how to create responsive card layouts using modern CSS techniques.</p>
-            <a class="card__link" href="unit-4/grid-layouts/cards.html">View Card Page</a>
+            <a class="card__link" href="unit-4/grid-layouts/cards.html">View Card Page<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
         <article class="card">
             <h3 class="card__title">Motion and Activity Dashboard</h3>
             <p class="card__text">Explore transitions, keyframe animations, and reduced-motion support in an activity
                 dashboard.</p>
-            <a class="card__link" href="unit-6/motion/index.html">View Motion Page</a>
+            <a class="card__link" href="unit-6/motion/index.html">View Motion Page<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
         </article>
     </section>
 
@@ -114,18 +163,18 @@
                 <h3 class="card__title">Subgrid Card Grid</h3>
                 <p class="card__text">Align card titles, body text, and links across shared grid tracks with subgrid.
                 </p>
-                <a class="card__link" href="unit-4/grid-layouts/cards.html">View Card Grid</a>
+                <a class="card__link" href="unit-4/grid-layouts/cards.html">View Card Grid<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
             </article>
             <article class="card">
                 <h3 class="card__title">Container Query Component</h3>
                 <p class="card__text">See one feature card adapt to narrow and wide container contexts.</p>
-                <a class="card__link" href="unit-4/advanced/container-demo.html">View Container Demo</a>
+                <a class="card__link" href="unit-4/advanced/container-demo.html">View Container Demo<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
             </article>
             <article class="card">
                 <h3 class="card__title">Sticky Section Headers</h3>
                 <p class="card__text">Explore sticky positioning, offsets, and overflow clipping in a long-form page.
                 </p>
-                <a class="card__link" href="unit-4/advanced/sticky-demo.html">View Sticky Demo</a>
+                <a class="card__link" href="unit-4/advanced/sticky-demo.html">View Sticky Demo<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg></a>
             </article>
         </div>
     </section>

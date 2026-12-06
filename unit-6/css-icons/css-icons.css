@@ -1,0 +1,225 @@
+/* ============================================================ */
+/* BASE STYLES (pre-pasted, not part of the video)              */
+/* Layout only. There are no icons in this section.             */
+/* ============================================================ */
+
+body {
+  font-family: system-ui, sans-serif;
+  background: oklch(0.2 0 0);
+  color: white;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.icon-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  color: white;
+}
+
+.icon-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  min-width: 160px;
+  border: 1px solid oklch(0.4 0 0);
+  border-radius: 8px;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: oklch(0.75 0 0);
+}
+
+.menu-button {
+  background: none;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  padding: 1.25rem 1rem;
+  color: inherit;
+  cursor: pointer;
+}
+
+
+/* ============================================================ */
+/* >>> STEP 1 | PART 2: FOUR COLORED BORDERS                    */
+/* >>> TEMPORARY. Re-comment this before turning on Step 2.     */
+/* ============================================================ */
+
+/* .arrow-down {
+  width: 0;
+  height: 0;
+  border: 20px solid;
+  border-top-color: tomato;
+  border-right-color: gold;
+  border-bottom-color: tomato;
+  border-left-color: gold;
+} */
+
+
+
+/* ============================================================ */
+/* >>> STEP 2 | PART 2: THE BORDER TRIANGLE                     */
+/* >>> REPLACES Step 1. KEEP ON.                                */
+/* ============================================================ */
+
+.arrow-down {
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 12px solid currentColor;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 3 | PART 3: THE ROTATED BORDER CHEVRON              */
+/* >>> KEEP ON.                                                 */
+/* ============================================================ */
+
+.chevron-right {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+
+/* ============================================================ */
+/* >>> STEP 4 | PART 4: ONE BAR (the middle bar)                */
+/* >>> KEEP ON. Steps 4, 5, and 6 build on each other.          */
+/* ============================================================ */
+
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 5 | PART 4: ADD ::before AND ::after                */
+/* >>> KEEP ON. Bars pile up because they are not positioned.   */
+/* ============================================================ */
+
+.hamburger::before,
+.hamburger::after {
+  content: '';
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 6 | PART 4: POSITION THE BARS                       */
+/* >>> KEEP ON. Now the three bars separate.                    */
+/* ============================================================ */
+
+.hamburger {
+  position: relative;
+}
+
+.hamburger::before,
+.hamburger::after {
+  position: absolute;
+  left: 0;
+}
+
+.hamburger::before {
+  top: -8px;
+}
+
+.hamburger::after {
+  top: 8px;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 7 is in index.html (the toggle script)              */
+/* ============================================================ */
+
+
+/* ============================================================ */
+/* >>> STEP 8 | PART 6: TRANSITIONS, IN SLOW MOTION             */
+/* >>> KEEP ON. --speed is 8 for slow motion.                   */
+/* >>> At the end of Part 6, change 8 to 1.                     */
+/* ============================================================ */
+
+.hamburger {
+  --speed: 8;
+}
+
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  transition:
+    transform calc(300ms * var(--speed)) ease-in-out,
+    background calc(200ms * var(--speed)) ease-in-out,
+    top calc(300ms * var(--speed)) ease-in-out;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 9 | PART 6: OPEN STATE, PIECE 1 (top)               */
+/* >>> KEEP ON. Bars slide to the center.                       */
+/* ============================================================ */
+
+.hamburger.is-open::before,
+.hamburger.is-open::after {
+  top: 0;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 10 | PART 6: OPEN STATE, PIECE 2 (transform)        */
+/* >>> KEEP ON. Bars rotate into an X.                          */
+/* ============================================================ */
+
+.hamburger.is-open::before {
+  transform: rotate(45deg);
+}
+
+.hamburger.is-open::after {
+  transform: rotate(-45deg);
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 11 | PART 6: OPEN STATE, PIECE 3 (background)       */
+/* >>> KEEP ON. The middle bar fades out.                       */
+/* ============================================================ */
+
+.hamburger.is-open {
+  background: transparent;
+}
+
+
+
+/* ============================================================ */
+/* >>> STEP 12 | PART 8: REDUCED MOTION GUARD                   */
+/* >>> KEEP ON.                                                 */
+/* ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .hamburger,
+  .hamburger::before,
+  .hamburger::after {
+    transition: none;
+  }
+}
