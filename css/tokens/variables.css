@@ -43,7 +43,7 @@
     /* Focus */
     --outline-width: 2px;
 
-    /* Shadows and effect tokens*/
+    /* Shadows and effect tokens */
     --hero-text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6), 0 4px 16px rgba(0, 0, 0, 0.4);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -69,4 +69,13 @@
     --gradient-vignette: radial-gradient(ellipse at center,
             transparent var(--vignette-clear),
             var(--vignette-color) 100%);
+
+    /* Unit 7 Capstone: Header nav */
+    --nav-text: var(--capstone-text);
+    --nav-hover-text: var(--capstone-link);
+    --nav-gap: var(--spacing-sm);
+    --nav-padding-vertical: var(--spacing-sm);
+    --nav-padding-horizontal: var(--spacing-md);
+    --nav-font-weight: 500;
+    --nav-hover-decoration: underline;
 }

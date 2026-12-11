@@ -54,4 +54,41 @@ html {
     --theme-toggle-bg-hover: color-mix(in srgb, var(--header-text) 30%, var(--header-bg));
     --theme-toggle-border-hover: color-mix(in srgb, var(--header-text) 55%, var(--header-bg));
 
+    /* ---- Unit 7 Capstone tokens: light-dark(light value, dark value) ---- */
+
+    /* Official brand palette (byui.edu/branding/color-guide) */
+    --capstone-brand-blue: #006EB6;
+    --capstone-gray: #949598;
+    --capstone-accent-blue: #214491;   /* accent: use sparingly, never for text */
+
+    /* Surfaces */
+    --background: light-dark(#ffffff, oklch(0.18 0.015 230));
+    --capstone-surface: light-dark(#ffffff, oklch(0.22 0.02 230));
+    --capstone-surface-alt: light-dark(#f2f2f2, oklch(0.25 0.02 230));
+    --capstone-border: light-dark(var(--capstone-gray), oklch(0.45 0.02 230));
+    --capstone-border-soft: light-dark(#e1e1e1, oklch(0.32 0.02 230));
+
+    /* Text */
+    --capstone-text: light-dark(#000000, oklch(0.9 0.01 230));
+    --capstone-body: var(--capstone-text);
+    --paragraph-text: var(--capstone-text);
+    --capstone-header: var(--capstone-text);
+    --capstone-subheader: var(--capstone-text);
+
+    /* Blue areas: utility bar, hero, stories band */
+    --capstone-nav: light-dark(var(--capstone-brand-blue), oklch(0.32 0.09 248));
+    --capstone-nav-text: #ffffff;
+
+    /* Links */
+    --capstone-link: light-dark(var(--capstone-brand-blue), oklch(0.75 0.12 245));
+    --accent-paragraph-text: var(--capstone-link);
+
+    /* Buttons */
+    --capstone-button: light-dark(var(--capstone-brand-blue), oklch(0.75 0.12 245));
+    --capstone-button-text: light-dark(#ffffff, oklch(0.18 0.015 230));
+    --capstone-button-hover: light-dark(var(--capstone-accent-blue), oklch(0.85 0.1 245));
+
+    /* Footer */
+    --capstone-footer: light-dark(#000000, oklch(0.12 0.01 230));
+    --capstone-small-footer: var(--capstone-footer);
 }
